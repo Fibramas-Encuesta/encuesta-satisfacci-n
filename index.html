@@ -228,6 +228,12 @@
       font-size: 18px;
     }
 
+    .logo-img {
+      height: 52px;
+      width: auto;
+      object-fit: contain;
+    }
+
     .nav-btn {
       background: transparent;
       border: 1px solid var(--border);
@@ -1231,8 +1237,7 @@
     <header class="site-header">
       <div class="header-inner">
         <a href="#" class="logo" onclick="goSurvey(event)">
-          <div class="logo-icon">⭐</div>
-          Encuesta de Satisfacción
+          <img src="logo.png" alt="Logo" class="logo-img" />
         </a>
         <button class="nav-btn" id="adminBtn" onclick="goAdminLogin()">🔐 Administrador</button>
       </div>
@@ -1242,7 +1247,7 @@
       <div class="survey-hero">
         <div class="badge">✨ Su opinión nos importa</div>
         <h1>¿Cómo fue su experiencia<br>con nuestro servicio?</h1>
-        <p>Complete esta breve encuesta y ayúdenos a mejorar la atención que le brindamos.<br>Solo toma 2 minutos.</p>
+        <p>Complete esta breve encuesta y ayúdenos a mejorar la atención que le brindamos.<br>Solo toma 1 minuto.</p>
       </div>
 
       <div class="progress-bar-wrap">
@@ -1410,7 +1415,8 @@
         </div>
       </form>
     </div>
-    <footer class="survey-footer">© 2026 Encuesta de Satisfacción · Sus respuestas son confidenciales</footer>
+    <footer class="survey-footer">© 2026 Encuesta de Satisfacción · Nuestro compromiso es contigo y con la calidad de tu
+      conexión</footer>
   </div>
 
   <!-- ======================== SUCCESS VIEW ======================== -->
